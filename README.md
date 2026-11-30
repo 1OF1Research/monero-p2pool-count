@@ -26,6 +26,16 @@ Day by day:
 | 2026-11-28 | 754 | 54 | 7.16% |
 | **Week** | **5,051** | **394** | **7.80%** |
 
+## The series
+
+This count runs every week, for the UTC week Sunday 00:00 to Sunday 00:00. Each week's page and data live under `series/`.
+
+| Week (UTC) | Heights | Blocks | P2Pool blocks | Share |
+|---|---|---|---|---|
+| 2026-11-22 – 2026-11-29 | 3,811,566–3,816,616 | 5,051 | 394 | 7.80% |
+
+Week page: [2026-11-22 – 2026-11-29](series/2026-11-22_2026-11-29.md)
+
 ## Why this count exists
 
 The figures the ecosystem quotes for P2Pool's share come from the P2Pool observer services. One operator runs all three public observers (for the main, mini and nano sidechains), and other sites build on that one service's sidechain estimates — recent readings put P2Pool at roughly 7–8% of the network. That may be right, but it rests on a single source. P2Pool pays its miners directly in the coinbase of each block it builds, so its blocks carry a shape the chain itself records. That makes an independent count possible: no observer, no sidechain feed — just the blocks.
