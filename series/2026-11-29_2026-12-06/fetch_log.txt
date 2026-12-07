@@ -1,0 +1,19 @@
+tip: 3822711 2026-12-07T12:35:09
+boundary heights: first ts>=start: 3816623  first ts>=end: 3821962
+fetching 5460 blocks (3816563..3822022), 0 cached
+  500/5460
+  1000/5460
+  1500/5460
+  2000/5460
+  2500/5460
+  3000/5460
+  3500/5460
+  4000/5460
+  4500/5460
+  5000/5460
+fetch complete: 5460 blocks cached
+WEEK by timestamp [1795910400,1796515200): total 4988, p2pool 393, share 7.879%
+week height span: 3816617 .. 3821604 contiguous: True
+mm-tagged blocks by coinbase output count: {'1': 2961, '20-49': 370, '50+': 74}
+mm-tagged blocks with 3..30 outputs (inspect): []
+cross-node sample (30 blocks): ALL MATCH
