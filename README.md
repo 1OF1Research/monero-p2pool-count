@@ -33,8 +33,10 @@ This count runs every week, for the UTC week Sunday 00:00 to Sunday 00:00. Each 
 | Week (UTC) | Heights | Blocks | P2Pool blocks | Share |
 |---|---|---|---|---|
 | 2026-11-22 – 2026-11-29 | 3,811,566–3,816,616 | 5,051 | 394 | 7.80% |
+| 2026-11-29 – 2026-12-06 | 3,816,617–3,821,604 | 4,988 | 393 | 7.88% |
 
 Week page: [2026-11-22 – 2026-11-29](series/2026-11-22_2026-11-29.md)
+Week page: [2026-11-29 – 2026-12-06](series/2026-11-29_2026-12-06.md)
 
 ## Why this count exists
 
