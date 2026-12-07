@@ -1,0 +1,186 @@
+{
+ "node_a": "https://monero.stackwallet.com:18081/json_rpc",
+ "node_b": "https://xmr-node.cakewallet.com:18081/json_rpc",
+ "sample": [
+  {
+   "height": 3816630,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3816808,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3817098,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3817187,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3817239,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3817728,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3817857,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3817970,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3818281,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3818292,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3818625,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3818811,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3818838,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3819141,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3819158,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3819222,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3819246,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3819469,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3819511,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3819796,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3819800,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3819878,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3819915,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3820338,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3820436,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3820711,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3820775,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3820921,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3821077,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  },
+  {
+   "height": 3821488,
+   "hash_match": true,
+   "outputs_match": true,
+   "extra_match": true
+  }
+ ]
+}

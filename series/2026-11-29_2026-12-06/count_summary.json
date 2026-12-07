@@ -1,0 +1,55 @@
+{
+ "week_utc": [
+  "2026-11-29T00:00:00Z",
+  "2026-12-06T00:00:00Z"
+ ],
+ "week_start_ts": 1795910400,
+ "week_end_ts": 1796515200,
+ "height_span": [
+  3816617,
+  3821604
+ ],
+ "total_blocks": 4988,
+ "p2pool_blocks": 393,
+ "share_pct": 7.879,
+ "observer_union_listed": 398,
+ "observer_canonical_overlap": 393,
+ "observer_orphaned_entries": [
+  3817181,
+  3819428,
+  3820132,
+  3820196,
+  3820947
+ ],
+ "counted_not_in_observer_lists": [],
+ "per_day": {
+  "2026-11-29": {
+   "total": 705,
+   "p2pool": 47
+  },
+  "2026-11-30": {
+   "total": 717,
+   "p2pool": 59
+  },
+  "2026-12-01": {
+   "total": 738,
+   "p2pool": 63
+  },
+  "2026-12-02": {
+   "total": 662,
+   "p2pool": 50
+  },
+  "2026-12-03": {
+   "total": 686,
+   "p2pool": 53
+  },
+  "2026-12-04": {
+   "total": 740,
+   "p2pool": 69
+  },
+  "2026-12-05": {
+   "total": 740,
+   "p2pool": 52
+  }
+ }
+}
